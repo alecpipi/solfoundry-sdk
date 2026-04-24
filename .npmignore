@@ -1,0 +1,27 @@
+# Source files
+src/
+tsconfig.json
+
+# Tests
+**/*.test.ts
+**/*.spec.ts
+__tests__/
+coverage/
+
+# Development files
+jest.config.js
+.eslintrc
+.prettierrc
+.gitignore
+CONTRIBUTING.md
+
+# Documentation (keep README)
+docs/
+typedoc/
+
+# IDE
+.vscode/
+.idea/
+
+# Build tools
+.github/
